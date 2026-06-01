@@ -1,0 +1,18 @@
+[package]
+name = "logistic-regression"
+version = "0.1.0"
+edition = "2021"
+description = "From-scratch binary logistic regression in Rust (mini-batch GD)"
+license = "MIT"
+
+[lib]
+name = "logistic_regression"
+path = "src/lib.rs"
+
+[[bin]]
+name = "demo"
+path = "src/bin/demo.rs"
+
+[profile.release]
+opt-level = 3
+lto = "thin"
